@@ -1,0 +1,11 @@
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+hobby = input("Enter your favorite hobby: ")
+place = input("Enter your hometown: ")
+dream = input("Enter your dream job: ")
+
+print(f"\n🎉 Welcome {name}! 🎉")
+print(f"You are {age} years old.")
+print(f"You love {hobby}.")
+print(f"You are from {place}.")
+print(f"Your dream job is {dream}.")
